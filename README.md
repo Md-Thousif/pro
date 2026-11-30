@@ -17,6 +17,7 @@ problems
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Md-Thousif/pro/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Md-Thousif/pro/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Md-Thousif/pro/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/Md-Thousif/pro/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Md-Thousif/pro/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Md-Thousif/pro/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Md-Thousif/pro/tree/master/0162-find-peak-element) |
@@ -242,6 +243,7 @@ problems
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Md-Thousif/pro/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Md-Thousif/pro/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/Md-Thousif/pro/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Md-Thousif/pro/tree/master/0389-find-the-difference) |
