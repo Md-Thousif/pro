@@ -1,11 +1,7 @@
 class Solution:
     def shuffle(self, nums: List[int], n: int) -> List[int]:
-        trav=len(nums)//2
         ans=[]
-        i=0
-        while(i<trav and trav<len(nums)):
+        for i in range(n):
             ans.append(nums[i])
-            i+=1
-            ans.append(nums[trav])
-            trav+=1
+            ans.append(nums[i+n])
         return ans
