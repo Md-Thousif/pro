@@ -5,8 +5,8 @@ class Solution:
         for i in range(len(nums)):
             if nums[i]==1:
                 c+=1
-            else:
                 ans=max(c,ans)
+            else:
                 c=0
-        ans=max(c,ans)
+
         return ans
