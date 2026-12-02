@@ -1,8 +1,8 @@
-class Solution(object):
-    def heightChecker(self, heights):
-        num=sorted(heights)
+class Solution:
+    def heightChecker(self, heig: list[int]) -> int:
+        nums=sorted(heig)
         c=0
-        for i in range(0,len(heights)):
-            if(num[i]!=heights[i]):
-                c+=1 
+        for i in range(len(heig)):
+            if nums[i]!=heig[i]:
+                c+=1
         return c
