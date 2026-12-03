@@ -1,17 +1,11 @@
-class Solution(object):
-    def maxProfit(self, p):
+class Solution:
+    def maxProfit(self, nums: list[int]) -> int:
+        buyy=nums[0]
         ans=0
-        buy=p[0]
-        i=1
-        while i<len(p):
-            if p[i]<buy:
-                buy=p[i]
-                i+=1
+        for i in range(1,len(nums)):
+            if buyy>nums[i]:
+                buyy=nums[i]
             else:
-                ans+=p[i]-buy
-                buy=p[i]
-                i+=1
+                ans+=nums[i]-buyy
+                buyy=nums[i]
         return ans
-                
-
-        
