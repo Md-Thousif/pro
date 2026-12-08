@@ -1,22 +1,21 @@
 import heapq
-class Solution(object):
-    def findRelativeRanks(self, score):
+class Solution:
+    def findRelativeRanks(self, score: list[int]) -> list[str]:
         ans=[""]*len(score)
-        res=[]
-        for i in range(0,len(score)):
-            heapq.heappush(res,(-score[i],i))
+        val=[]
+        for i in range(len(score)):
+            heapq.heappush(val,(-score[i],i))
         rank=1
-        while res:
-            neg,indx=heapq.heappop(res)
+        while val:
+            neg,inx=heapq.heappop(val)
             if rank==1:
-                ans[indx]="Gold Medal"
+                ans[inx]="Gold Medal"
             elif rank==2:
-                ans[indx]="Silver Medal"
+                ans[inx]="Silver Medal"
             elif rank==3:
-                ans[indx]="Bronze Medal"
+                ans[inx]="Bronze Medal"
             else:
-                ans[indx]=str(rank)
+                ans[inx]=str(rank)
             rank+=1
         return ans
-
         
