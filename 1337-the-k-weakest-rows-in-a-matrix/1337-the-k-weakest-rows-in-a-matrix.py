@@ -1,20 +1,20 @@
 import heapq
-class Solution(object):
-    def kWeakestRows(self, mat, k):
+class Solution:
+    def kWeakestRows(self, mat: list[list[int]], k: int) -> list[int]:
         ans=[]
         res=[]
-        
+        c=0
         for i in range(len(mat)):
-            count = 0
             for j in range(len(mat[i])):
-                if mat[i][j] == 1:
-                    count += 1
-            heapq.heappush(ans,(-count,-i))
+                if mat[i][j]==1:
+                    c+=1
+            heapq.heappush(ans,(-c,-i))
+            c=0
             if len(ans)>k:
                 heapq.heappop(ans)
         ans.sort(reverse=True)
-        for num,idx in ans:
-            res.append(-idx)
-       
+        for n,row in ans:
+            res.append(-row)
         return res
+
         
