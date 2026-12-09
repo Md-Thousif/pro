@@ -1,16 +1,14 @@
 import heapq
-class Solution(object):
-    def numberGame(self, nums):
+class Solution:
+    def numberGame(self, nums: List[int]) -> List[int]:
+        arr=[]
         ans=[]
-        res=[]
-        
         for i in range(len(nums)):
-            heapq.heappush(ans,nums[i])
-        while ans:
-            alice=heapq.heappop(ans)
-            bob=heapq.heappop(ans)
-            res.append(bob)
-            res.append(alice)
-        return res
-
+            heapq.heappush(arr,nums[i])
+        while arr:
+            alice=heapq.heappop(arr)
+            bob=heapq.heappop(arr)
+            ans.append(bob)
+            ans.append(alice)
+        return ans
         
