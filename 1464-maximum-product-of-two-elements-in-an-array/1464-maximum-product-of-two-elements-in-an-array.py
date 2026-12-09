@@ -1,14 +1,19 @@
 import heapq
-class Solution(object):
-    def maxProduct(self, nums):
+class Solution:
+    def maxProduct(self, nums: list[int]) -> int:
+        summ=1
         ans=[]
         for i in range(len(nums)):
-            heapq.heappush(ans,nums[i])
-            if len(ans)>2:
-                heapq.heappop(ans)
-        return (ans[0]-1)*(ans[1]-1)
+           
+            heapq.heappush(ans,-nums[i])
+    
+        a=-heapq.heappop(ans)
+        b=-heapq.heappop(ans)
+        a=a-1
+        b=b-1
+        summ=a*b
+        return summ
+            
 
-
-
-
+        
         
