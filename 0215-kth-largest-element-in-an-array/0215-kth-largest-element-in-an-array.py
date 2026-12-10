@@ -1,9 +1,11 @@
 import heapq
-class Solution(object):
-    def findKthLargest(self, nums, k):
+class Solution:
+    def findKthLargest(self, nums: list[int], k: int) -> int:
         ans=[]
-        for num in nums:
-            heapq.heappush(ans,num)
-            if len(ans)>k:
-                heapq.heappop(ans)
-        return ans[0]
+        for i in range(len(nums)):
+            heapq.heappush(ans,-(nums[i]))
+        while k-1>0:
+            heapq.heappop(ans)
+            k-=1
+        return -ans[0]
+        
