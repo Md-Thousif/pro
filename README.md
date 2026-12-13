@@ -53,6 +53,7 @@ problems
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Md-Thousif/pro/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Md-Thousif/pro/tree/master/1470-shuffle-the-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Md-Thousif/pro/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1833-maximum-ice-cream-bars](https://github.com/Md-Thousif/pro/tree/master/1833-maximum-ice-cream-bars) |
 | [1929-concatenation-of-array](https://github.com/Md-Thousif/pro/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Md-Thousif/pro/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Md-Thousif/pro/tree/master/2965-find-missing-and-repeated-values) |
@@ -200,6 +201,7 @@ problems
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Md-Thousif/pro/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Md-Thousif/pro/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Md-Thousif/pro/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/Md-Thousif/pro/tree/master/1833-maximum-ice-cream-bars) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Md-Thousif/pro/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2974-minimum-number-game](https://github.com/Md-Thousif/pro/tree/master/2974-minimum-number-game) |
 ## Stack
@@ -265,6 +267,7 @@ problems
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Md-Thousif/pro/tree/master/1051-height-checker) |
+| [1833-maximum-ice-cream-bars](https://github.com/Md-Thousif/pro/tree/master/1833-maximum-ice-cream-bars) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -299,6 +302,7 @@ problems
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Md-Thousif/pro/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Md-Thousif/pro/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Md-Thousif/pro/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1833-maximum-ice-cream-bars](https://github.com/Md-Thousif/pro/tree/master/1833-maximum-ice-cream-bars) |
 ## Matrix
 |  |
 | ------- |
