@@ -148,6 +148,7 @@ problems
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Md-Thousif/pro/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Md-Thousif/pro/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/Md-Thousif/pro/tree/master/1844-replace-all-digits-with-characters) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Md-Thousif/pro/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Queue
 |  |
 | ------- |
@@ -215,6 +216,7 @@ problems
 | [0844-backspace-string-compare](https://github.com/Md-Thousif/pro/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Md-Thousif/pro/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Md-Thousif/pro/tree/master/1441-build-an-array-with-stack-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Md-Thousif/pro/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
@@ -225,6 +227,7 @@ problems
 | [1929-concatenation-of-array](https://github.com/Md-Thousif/pro/tree/master/1929-concatenation-of-array) |
 | [2974-minimum-number-game](https://github.com/Md-Thousif/pro/tree/master/2974-minimum-number-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Md-Thousif/pro/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Md-Thousif/pro/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sliding Window
 |  |
 | ------- |
