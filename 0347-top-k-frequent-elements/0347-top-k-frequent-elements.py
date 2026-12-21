@@ -1,14 +1,10 @@
 import heapq
+from collections import Counter
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-        m={}
+        m=Counter(nums)
         ans=[]
         nums1=[]
-        for i in range(len(nums)):
-            if nums[i] in m:
-                m[nums[i]]+=1
-            else:
-                m[nums[i]]=1
         for x,l in m.items():
             heapq.heappush(ans,(l,x))
             if len(ans)>k:
