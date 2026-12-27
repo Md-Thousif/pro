@@ -212,6 +212,7 @@ problems
 | ------- |
 | [0020-valid-parentheses](https://github.com/Md-Thousif/pro/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0144-binary-tree-preorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Md-Thousif/pro/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0678-valid-parenthesis-string](https://github.com/Md-Thousif/pro/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/Md-Thousif/pro/tree/master/0682-baseball-game) |
@@ -345,18 +346,21 @@ problems
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0144-binary-tree-preorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Md-Thousif/pro/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Md-Thousif/pro/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0144-binary-tree-preorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Md-Thousif/pro/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Md-Thousif/pro/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0144-binary-tree-preorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Md-Thousif/pro/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Md-Thousif/pro/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
