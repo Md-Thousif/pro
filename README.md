@@ -347,6 +347,7 @@ problems
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/Md-Thousif/pro/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Md-Thousif/pro/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Md-Thousif/pro/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
@@ -354,6 +355,7 @@ problems
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/Md-Thousif/pro/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Md-Thousif/pro/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Md-Thousif/pro/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
@@ -361,6 +363,7 @@ problems
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Md-Thousif/pro/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/Md-Thousif/pro/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Md-Thousif/pro/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Md-Thousif/pro/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
@@ -371,5 +374,6 @@ problems
 ## Breadth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/Md-Thousif/pro/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Md-Thousif/pro/tree/master/0783-minimum-distance-between-bst-nodes) |
 <!---LeetCode Topics End-->
